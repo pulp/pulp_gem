@@ -84,7 +84,7 @@ def _publish_compact_index(lines, relative_path, publication, timestamp=False, w
 def _create_index(publication, path="", links=None):
     links = links or []
     links = (li if li.endswith("/") else str(Path(li).relative_to(path)) for li in links)
-    template = Template(index_template)
+    template = Template(index_template, autoescape=True)
     index_path = f"{path}index.html"
     if path:
         Path(path).mkdir(exist_ok=True)
