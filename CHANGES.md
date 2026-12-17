@@ -8,6 +8,14 @@
 
 [//]: # (towncrier release notes start)
 
+## 0.9.1 (2026-12-17) {: #0.9.1 }
+
+#### Bugfixes {: #0.9.1-bugfix }
+
+- Added autoescape to rendering html templates to prevent chances for cross site scripting.
+
+---
+
 ## 0.9.0 (2026-11-04) {: #0.9.0 }
 
 #### Features {: #0.9.0-feature }
