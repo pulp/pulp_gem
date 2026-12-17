@@ -1,0 +1,1 @@
+Added autoescape to rendering html templates to prevent chances for cross site scripting.
